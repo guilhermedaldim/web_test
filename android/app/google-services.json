@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "273667224543",
+    "project_id": "timdscds",
+    "storage_bucket": "timdscds.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:273667224543:android:02fd97332e396dc27c0a6a",
+        "android_client_info": {
+          "package_name": "br.com.tim.tim_ds"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAUUdgxcZ1-Q98psvUkONBFsyotskuoAUE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:273667224543:android:e0864909162079427c0a6a",
+        "android_client_info": {
+          "package_name": "br.com.tim.tim_ds.host"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAUUdgxcZ1-Q98psvUkONBFsyotskuoAUE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:273667224543:android:8687e343e7fc00747c0a6a",
+        "android_client_info": {
+          "package_name": "com.example.web_test"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAUUdgxcZ1-Q98psvUkONBFsyotskuoAUE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

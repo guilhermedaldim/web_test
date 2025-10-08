@@ -1,0 +1,2 @@
+/Users/gdaldims/Development/Testes/web_test/android/app/.cxx/Debug/293h1j5a/armeabi-v7a/CMakeFiles/edit_cache.dir
+/Users/gdaldims/Development/Testes/web_test/android/app/.cxx/Debug/293h1j5a/armeabi-v7a/CMakeFiles/rebuild_cache.dir

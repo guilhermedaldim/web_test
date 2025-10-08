@@ -1,0 +1,2 @@
+/Users/gdaldims/Development/Testes/web_test/android/app/.cxx/RelWithDebInfo/3x66se2r/x86/CMakeFiles/edit_cache.dir
+/Users/gdaldims/Development/Testes/web_test/android/app/.cxx/RelWithDebInfo/3x66se2r/x86/CMakeFiles/rebuild_cache.dir
